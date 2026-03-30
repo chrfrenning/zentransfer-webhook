@@ -1,0 +1,8 @@
+name = "ztwebhook"
+main = "src/index.js"
+compatibility_date = "2026-03-30"
+compatibility_flags = ["nodejs_compat"]
+
+[[r2_buckets]]
+binding = "PHOTOSTORE"
+bucket_name = "photostore"
